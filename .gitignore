@@ -1,0 +1,35 @@
+# Исполняемые файлы
+*.exe
+*.out
+tea
+tea.exe
+
+# Объектные файлы
+*.o
+*.obj
+
+# Временные и тестовые файлы
+test_*.txt
+test_*.tea
+*.tea
+*_decrypted.*
+*_encrypted.*
+
+# Системные файлы Windows
+Thumbs.db
+Desktop.ini
+
+# Системные файлы MacOS
+.DS_Store
+
+# IDE и редакторы
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Отладочная информация
+*.pdb
+*.ilk
+
